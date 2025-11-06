@@ -13,49 +13,36 @@ This repository provides a structured catalog of public datasets ideal for:
 
 ## 📊 Dataset Categories
 
-- **Tabular Data** - Structured datasets for regression and classification
-- **Image Collections** - Datasets for computer vision tasks
-- **Text Corpora** - Natural language processing and generation datasets
-- **Time Series** - Sequential data for predictive modeling
-- **Graph Data** - Network and relationship datasets
-- **Audio Samples** - Speech and sound processing collections
-- **Multimodal** - Combined data types for advanced applications
+Browse our dataset collections by type:
 
-## 🛠️ Data Pipeline Integration
+- [Computer Vision Datasets](datasets/vision/README.md) - Image datasets for object detection, classification, and more
+- [Natural Language Processing Datasets](datasets/nlp/README.md) - Text datasets for NLP tasks
+- [Tabular Datasets](datasets/tabular/README.md) - Structured data for regression and classification
+- [Time Series Datasets](datasets/time-series/README.md) - Sequential data for forecasting and analysis
+- [Graph Datasets](datasets/graph/README.md) - Network and relationship data
+- [Audio Datasets](datasets/audio/README.md) - Speech and sound processing collections
+- [Multimodal Datasets](datasets/multimodal/README.md) - Combined data types for advanced applications
 
-### Data Acquisition
-Browse our collection to find datasets suitable for your specific AI/ML project requirements.
+## 🛠️ Data Pipeline Resources
 
-### Data Preprocessing
-Many datasets require cleaning, normalization, and feature engineering before model training:
-- Handle missing values
-- Normalize numerical features
-- Encode categorical variables
-- Balance class distributions
-- Filter outliers
+### Data Processing Guides
 
-### Model Training
-Use these datasets to:
-- Train supervised learning models
-- Develop unsupervised clustering algorithms
-- Fine-tune pre-trained models
-- Validate model performance
-- Test transfer learning capabilities
+- [Data Cleaning Best Practices](guides/preprocessing/data_cleaning_best_practices.md) - Essential techniques for preparing ML-ready data
+- [Model Evaluation Metrics](guides/evaluation/model_evaluation_metrics.md) - Comprehensive guide to measuring model performance
+- [ML Data Pipeline Architecture](guides/pipelines/ml_data_pipeline_architecture.md) - Building scalable data pipelines for ML
 
-### Evaluation & Refinement
-Leverage these datasets to:
-- Perform cross-validation
-- Measure model performance
-- Identify bias in training data
-- Implement iterative improvement cycles
+### Example Notebooks
 
-## 📚 Contents
+- [Tabular Data Exploration](notebooks/tabular_data_exploration.md) - Walkthrough of exploring and preprocessing tabular data
+- [NLP Text Preprocessing](notebooks/nlp_text_preprocessing.md) - Techniques for preparing text data for ML models
 
-See [datasets.md](datasets.md) for the complete catalog of datasets organized by category.
+## 📚 General Dataset Resources
+
+For a complete list of dataset sources, see our [original dataset catalog](datasets.md).
 
 ## 🤝 Contributing
 
-Contributions welcome! If you know of high-quality datasets suitable for AI/ML applications, please submit a pull request.
+We welcome contributions! Please see our [Contributing Guidelines](CONTRIBUTING.md) for details on how to add datasets or examples.
 
 ## 📄 License
 
